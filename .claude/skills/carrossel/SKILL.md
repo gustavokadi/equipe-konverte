@@ -27,6 +27,13 @@ Se o comando avisar que há referência mais nova que o guia, atualize o guia e 
 3. Skill `estrategia`. Uma tese e uma experiência livre.
 4. O desenho segue `guia-visual.md`, não um modelo padrão da ferramenta.
 
+## Texto e gancho
+Antes de escrever os slides, leia `guias/escrita/checklist-anti-ia.md` e `guias/escrita/banco-de-ganchos.md`.
+- Slide 1 é o gancho: escolha um tipo do banco (dor, cena, número real, erro, pergunta, opinião) e anote qual na ficha.
+- Cada carrossel puxa pelo menos 1 caso ou número real de `memoria/experiencias.md` ou do que o cliente contou. Sem caso real, peça. Não invente número nem cena.
+- Um assunto por slide, frases de tamanhos diferentes, sem "não é X, é Y" em excesso, sem regra de três, sem vocabulário de IA.
+- Último slide com uma ação só.
+
 ## Escrever
 O padrão é foto e letra, no clima do `guia-visual.md` (para a maioria dos clientes: foto de verdade, letra grande por cima ou ao lado, paleta coesa). A spec não leva `"estilo": "basico"`.
 

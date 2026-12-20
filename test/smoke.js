@@ -89,7 +89,7 @@ function main() {
 
   const comandos = [
     'instalar', 'novo-cliente', 'radar', 'pautas', 'carrossel', 'reels', 'roteiro-clone',
-    'site', 'proposta', 'prospeccao', 'anuncio', 'painel', 'salvar', 'seo',
+    'site', 'proposta', 'prospeccao', 'anuncio', 'painel', 'salvar', 'seo', 'agenda',
   ];
   for (const nome of comandos) {
     assert.ok(fs.existsSync(path.join(RAIZ, '.claude/commands', `${nome}.md`)), nome);

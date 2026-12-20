@@ -257,7 +257,9 @@ function htmlBasico(slide, width, height) {
     ? slide.linhas
     : String(slide.texto || slide.titulo || '').split('\n').filter(Boolean);
   const chars = linhas.join(' ').length;
-  const tamanho = chars < 32 ? 86 : chars < 60 ? 68 : chars < 110 ? 54 : 44;
+  // Campos opcionais por slide (sem eles, o desenho é o mesmo de antes):
+  // tamanho, tamanhoTitulo, tamanhoItens, subtitulo, tamanhoSubtitulo, chamada, tamanhoChamada
+  const tamanho = Number(slide.tamanho) || (chars < 32 ? 86 : chars < 60 ? 68 : chars < 110 ? 54 : 44);
   const corpo = linhas
     .map((linha) => `<p style="margin:0 0 18px;">${escapar(linha)}</p>`)
     .join('');
@@ -266,12 +268,18 @@ function htmlBasico(slide, width, height) {
     ? `<div style="margin-top:28px;text-align:left;">${itens
         .map(
           (item) =>
-            `<p style="margin:0 0 22px;font-size:46px;font-weight:700;line-height:1.2;">- ${escapar(item)}</p>`
+            `<p style="margin:0 0 22px;font-size:${Number(slide.tamanhoItens) || 46}px;font-weight:700;line-height:1.2;">- ${escapar(item)}</p>`
         )
         .join('')}</div>`
     : '';
   const titulo = slide.titulo
-    ? `<p style="margin:0 0 8px;font-size:${itens.length ? 62 : tamanho}px;font-weight:700;line-height:1.12;">${escapar(slide.titulo)}</p>`
+    ? `<p style="margin:0 0 8px;font-size:${Number(slide.tamanhoTitulo) || (itens.length ? 62 : tamanho)}px;font-weight:700;line-height:1.12;">${escapar(slide.titulo)}</p>`
+    : '';
+  const subtitulo = slide.subtitulo
+    ? `<p style="margin:18px 0 0;font-size:${Number(slide.tamanhoSubtitulo) || 46}px;font-weight:600;line-height:1.12;opacity:0.72;">${escapar(slide.subtitulo)}</p>`
+    : '';
+  const chamada = slide.chamada
+    ? `<p style="display:inline-block;margin:64px 0 0;padding:22px 48px;border:3px solid ${pal.fg};border-radius:999px;font-size:${Number(slide.tamanhoChamada) || 46}px;font-weight:700;line-height:1.1;">${escapar(slide.chamada)}</p>`
     : '';
   return documento(
     { fundo: pal.bg, texto: pal.fg, corpo: "'Inter', sans-serif", titulo: "'Inter', sans-serif", destaque: pal.fg },
@@ -280,7 +288,7 @@ function htmlBasico(slide, width, height) {
     `${iconeCarrossel(pal.fg)}
     <div style="height:100%;background:${pal.bg};color:${pal.fg};display:flex;align-items:center;justify-content:center;padding:128px 84px 110px;text-align:${itens.length ? 'left' : 'center'};">
       <div style="width:100%;font-family:'Inter',sans-serif;font-weight:700;font-size:${tamanho}px;line-height:1.15;">
-        ${titulo}${itens.length ? '' : corpo}${lista}
+        ${titulo}${subtitulo}${itens.length ? '' : corpo}${lista}${chamada}
       </div>
     </div>
     <div style="position:absolute;left:0;right:0;bottom:42px;text-align:center;font-family:'Inter',sans-serif;font-size:24px;letter-spacing:0.02em;color:${pal.fg};opacity:0.72;">${escapar(slide.rodape || '')}</div>`

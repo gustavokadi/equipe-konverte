@@ -20,6 +20,7 @@ Quando a pessoa escrever um comando com barra, abra o arquivo correspondente e s
 | /painel | `.claude/skills/painel/SKILL.md` |
 | /salvar | `.claude/skills/salvar/SKILL.md` |
 | /seo | `.claude/skills/seo/SKILL.md` |
+| /agenda | `.claude/skills/agenda/SKILL.md` |
 
 Os scripts `node motor/...` rodam sem Claude. PNG, mp4 e HTML não precisam de API paga.
 

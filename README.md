@@ -108,6 +108,7 @@ A demo pronta está em `clientes/clinica-sorriso-bom`. Leia o `DEMO.md` de lá a
 | `/painel` | `painel/index.html` |
 | `/salvar` | Registro, aprovação, status de publicado |
 | `/seo` | Título, descrição e página |
+| `/agenda` | Plano do dia ou da semana, com as suas metas |
 
 Codex usa `AGENTS.md`. A lista aponta para a mesma skill.
 
@@ -127,6 +128,8 @@ Volume baixo, aquecer o número, nunca em massa, uma mensagem por vez, primeiro 
 O caminho padrão é ffmpeg, de graça. Transcrição, se você quiser automática, é Whisper na sua máquina (`pip install -U openai-whisper` ou whisper.cpp). Sem isso, o reel aceita um `.srt` escrito no roteiro.
 
 Remotion e HyperFrames são extras. Remotion, para empresa com mais de 3 pessoas, pede Company License, e automação de render tem outro plano. Detalhe em `TERCEIROS.md` e na skill `video-opcional`. Os arquivos desses projetos não foram copiados para cá.
+
+Texto na tela, B-roll com gancho e molde animado: `guias/video.md`.
 
 ## Chaves que ficam com você
 

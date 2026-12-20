@@ -28,6 +28,15 @@ O script reprova travessão e as palavras da seção "proibidas" do antimodelo. 
 9. Hashtag demais. No máximo 6 no carrossel, 8 se a peça for só distribuição e a memória permitir.
 10. Para site: sem CTA visível, sem responsivo, com overflow horizontal.
 
+## Escrita anti-IA e gancho (obrigatório em toda peça de texto)
+Leia `guias/escrita/checklist-anti-ia.md` e passe a peça item por item. Reprove com 3 ou mais sinais. Os que mais aparecem: vocabulário de IA (jornada, cenário, alavancar, ecossistema), "não é X, é Y" mais de uma vez, regra de três, frase de importância inflada, fonte vaga ("especialistas dizem"), conclusão que repete o texto.
+
+A peça precisa ter pelo menos 2 destes: nome ou número real, caso ou cena, opinião do cliente, algo que deu errado, fala no jeito dele. Se faltar, peça ao cliente ou busque em `memoria/experiencias.md`. Não invente.
+
+Gancho: confira o tipo em `guias/escrita/banco-de-ganchos.md`. Slide 1 de carrossel e primeiros 3 segundos de vídeo têm que abrir com dor, cena, número real, erro, pergunta ou opinião. Reprove abertura de enchimento ("No mundo atual", "Você sabia que", "Vou te contar").
+
+Registre no `ficha.md` qual gancho foi usado, para a tabela de testes do banco de ganchos.
+
 ## Guia visual, carrossel
 `node motor/qa.js --cliente <slug> --carrossel <spec.json>`
 

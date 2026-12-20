@@ -26,7 +26,7 @@ O plano fica em `config/tier.json`. Troca sem reinstalar: `node motor/instalar.j
 Render de PNG, vídeo e página não gasta API de IA. Quem gasta token é a conversa com o modelo, no plano que a pessoa já tem.
 
 ## Comandos
-`/instalar` `/novo-cliente` `/radar` `/pautas` `/carrossel` `/reels` `/roteiro-clone` `/site` `/proposta` `/prospeccao` `/anuncio` `/painel` `/salvar`
+`/instalar` `/novo-cliente` `/radar` `/pautas` `/carrossel` `/reels` `/roteiro-clone` `/site` `/proposta` `/prospeccao` `/anuncio` `/painel` `/salvar` `/seo` `/agenda`
 
 Cada um tem arquivo em `.claude/commands/` e skill em `.claude/skills/<nome>/SKILL.md`. Siga a skill. Não resuma por cima dela.
 
@@ -40,7 +40,9 @@ Cada um tem arquivo em `.claude/commands/` e skill em `.claude/skills/<nome>/SKI
 ## Mapa
 - `clientes/` memória e entregas
 - `motor/` render, ffmpeg, instalação, QA, painel, deploy
-- `motor/fontes/` Bebas Neue e Inter, OFL
+- `motor/fontes/` Bebas Neue, Inter, Poppins, Montserrat e Courier Prime, OFL
+- `guias/escrita/` checklist de texto e banco de ganchos, lidos antes de escrever
+- `guias/video.md` texto na tela, B-roll e molde animado
 - `agencia/oferta.md` preço oficial de cuidado gerenciado: R$ 2.000 por mês, por enquanto. Sem outros preços de agência.
 - `painel/index.html` painel local
 - `AGENTS.md` e `GEMINI.md` para Codex, Gemini CLI e Antigravity

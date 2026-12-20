@@ -10,6 +10,7 @@ Conferido em 5 de novembro de 2026. Licença muda. Antes de atualizar um extra, 
 | Motor HTML para PNG | o mesmo template, `scripts/render-engine.js` | o mesmo | Reimplementado em `motor/render-engine.js`, com fontes locais e Chrome do sistema |
 | Bebas Neue | The Bebas Neue Project Authors | SIL OFL 1.1 | Arquivo em `motor/fontes`, com `OFL-BebasNeue.txt` |
 | Inter | The Inter Project Authors | SIL OFL 1.1 | Regular e Bold instanciados da fonte variável oficial, para Chrome e ffmpeg. `OFL-Inter.txt` |
+| Poppins, Montserrat e Courier Prime | Os autores de cada fonte | SIL OFL 1.1 | Arquivos em `motor/fontes`, com a licença de cada uma ao lado |
 | puppeteer-core | Google, via npm | Apache-2.0 | Dependência. Não usamos o pacote `puppeteer` completo, para fugir do postinstall que quebra no npm 11 |
 
 ## Usado por instalação, sem copiar o código

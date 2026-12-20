@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0, 2026-12-20
+
+- `/agenda`: plano do dia e da semana, com metas e tarefas que ficam só na máquina da pessoa
+- Guias de escrita: checklist contra texto com cara de IA e banco de ganchos. Carrossel e QA passam a usar os dois
+- Agente `revisor-conteudo`
+- Pautas com objetivo, CTA e métrica por peça
+- Vídeo: texto na tela, B-roll com gancho em quatro estilos e molde animado, em `guias/video.md`
+- Carrossel básico aceita subtítulo, chamada e tamanhos por slide
+- Três famílias de fonte novas, todas OFL
+
 ## 1.3.2, 2026-11-05
 
 - A licença deixa claro: uso no próprio negócio do comprador. Sem revenda, redistribuição ou sublicença do pacote. As peças para os clientes dele podem ser entregues.

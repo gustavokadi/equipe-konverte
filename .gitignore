@@ -11,3 +11,10 @@ config/ambiente.json
 .wrangler/
 dist/
 .cache/
+agencia/pessoal/
+.venv*/
+__pycache__/
+.claude/settings.local.json
+.mcp.json
+*.pem
+*.key

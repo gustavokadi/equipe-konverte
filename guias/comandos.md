@@ -18,5 +18,6 @@ A skill manda. Este arquivo é só o índice.
 | /painel | `.claude/skills/painel/SKILL.md` |
 | /salvar | `.claude/skills/salvar/SKILL.md` |
 | /seo | `.claude/skills/seo/SKILL.md` |
+| /agenda | `.claude/skills/agenda/SKILL.md` |
 
 Skills que os comandos chamam, e que não são barra: `onboarding`, `dna-de-voz`, `estrategia`, `qa`, `metodo`, `seguranca`, `design`, `leitura-materiais`, `video-opcional`.
